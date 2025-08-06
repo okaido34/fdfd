@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Vitória</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Montserrat:wght@400;700&display=swap');
+        
+        .gradient-text {
+            background: linear-gradient(45deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            background-size: 300% 300%;
+            animation: gradient 8s ease infinite;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        .heart-beat {
+            animation: heartbeat 1.5s ease-in-out infinite both;
+        }
+        
+        .float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .rotate {
+            animation: rotate 20s linear infinite;
+        }
+        
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .flicker {
+            animation: flicker 3s linear infinite;
+        }
+        
+        @keyframes flicker {
+            0%, 19.999%, 22%, 62.999%, 64%, 64.999%, 70%, 100% {
+                opacity: 1;
+            }
+            20%, 21.999%, 63%, 63.999%, 65%, 69.999% {
+                opacity: 0.4;
+            }
+        }
+    </style>
+</head>
+<body class="gradient-bg min-h-screen flex flex-col items-center justify-center p-4 overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
+        <div class="absolute top-10 left-1/4 w-16 h-16 rounded-full bg-pink-200 opacity-20 animate-pulse rotate"></div>
+        <div class="absolute top-1/3 right-1/4 w-24 h-24 rounded-full bg-purple-200 opacity-20 animate-pulse rotate" style="animation-delay: -5s;"></div>
+        <div class="absolute bottom-1/4 left-1/3 w-20 h-20 rounded-full bg-blue-200 opacity-20 animate-pulse rotate" style="animation-delay: -10s;"></div>
+        <div class="absolute top-3/4 right-1/3 w-12 h-12 rounded-full bg-red-200 opacity-20 animate-pulse rotate" style="animation-delay: -15s;"></div>
+    </div>
+
+    <div class="relative z-10 text-center max-w-4xl w-full px-4">
+        <div class="heart-beat mb-8">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-24 w-24 mx-auto text-red-500" viewBox="0 0 20 20" fill="currentColor">
+                <path fill-rule="evenodd" d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z" clip-rule="evenodd" />
+            </svg>
+        </div>
+        
+        <h1 class="text-5xl md:text-7xl font-bold mb-6 gradient-text font-pacifico animate__animated animate__fadeInDown">
+            Eu te amo Vitória
+        </h1>
+        
+        <p class="text-2xl md:text-3xl font-medium text-white font-montserrat animate__animated animate__fadeInUp animate__delay-1s flicker">
+            Não sei nada de álgebra
+        </p>
+        
+        <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-4 animate__animated animate__fadeIn animate__delay-2s">
+            <div class="bg-white bg-opacity-20 backdrop-blur-md rounded-lg p-4 shadow-lg float" style="animation-delay: 0.5s;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 mx-auto text-pink-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+                </svg>
+                <p class="text-white mt-2">Amor infinito</p>
+            </div>
+            
+            <div class="bg-white bg-opacity-20 backdrop-blur-md rounded-lg p-4 shadow-lg float" style="animation-delay: 1s;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 mx-auto text-purple-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+                <p class="text-white mt-2">Sempre contigo</p>
+            </div>
+            
+            <div class="bg-white bg-opacity-20 backdrop-blur-md rounded-lg p-4 shadow-lg float" style="animation-delay: 1.5s;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 mx-auto text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <p class="text-white mt-2">Para sempre</p>
+            </div>
+            
+            <div class="bg-white bg-opacity-20 backdrop-blur-md rounded-lg p-4 shadow-lg float" style="animation-delay: 2s;">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 mx-auto text-yellow-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                </svg>
+                <p class="text-white mt-2">Minha luz</p>
+            </div>
+        </div>
+        
+        <div class="mt-12 animate__animated animate__fadeIn animate__delay-3s">
+            <button class="bg-white bg-opacity-30 hover:bg-opacity-50 text-white font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg">
+                .,.
+            </button>
+        </div>
+    </div>
+    
+    <div class="absolute bottom-4 left-0 right-0 text-center text-white text-opacity-70 text-sm animate__animated animate__fadeIn animate__delay-4s">
+        Feito com ❤️ especialmente para você, Vitória
+    </div>
+    
+    <script>
+        // Adicionando mais interatividade
+        document.querySelector('button').addEventListener('click', function() {
+            const hearts = document.createElement('div');
+            hearts.innerHTML = '❤️';
+            hearts.className = 'text-4xl absolute animate-heart';
+            hearts.style.left = Math.random() * window.innerWidth + 'px';
+            hearts.style.top = Math.random() * window.innerHeight + 'px';
+            hearts.style.animation = 'heartFall linear forwards';
+            document.body.appendChild(hearts);
+            
+            setTimeout(() => {
+                hearts.remove();
+            }, 5000);
+            
+            // Adiciona animação ao botão
+            this.classList.add('animate__animated', 'animate__pulse');
+            setTimeout(() => {
+                this.classList.remove('animate__animated', 'animate__pulse');
+            }, 1000);
+        });
+        
+        // Adiciona estilos dinâmicos para a animação dos corações
+        const style = document.createElement('style');
+        style.innerHTML = `
+            @keyframes heartFall {
+                0% {
+                    transform: translateY(-100vh) scale(0.5);
+                    opacity: 0;
+                }
+                10% {
+                    opacity: 1;
+                }
+                100% {
+                    transform: translateY(100vh) scale(1.5);
+                    opacity: 0;
+                }
+            }
+            
+            .animate-heart {
+                animation: heartFall 5s linear forwards;
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+</body>
+</html>
